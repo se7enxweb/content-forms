@@ -8,6 +8,7 @@ on:
 
 jobs:
     content-forms:
+        if: github.repository_owner == 'ibexa'
         name: "Content Forms browser tests"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
