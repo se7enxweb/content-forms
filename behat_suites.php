@@ -25,7 +25,7 @@ return (new Config())
                 UserRegistrationContext::class,
                 YamlConfigurationContext::class
             )
-            ->withPaths('vendor/se7enxweb/content-forms/features/User/Setup')))
+            ->withPaths('vendor/ibexa/content-forms/features/User/Setup')))
     ->withProfile((new Profile('content-forms'))
         ->withSuite((new Suite('content_edit'))
             ->withContexts(
@@ -33,18 +33,18 @@ return (new Config())
                 ContentTypeContext::class,
                 PagelayoutContext::class
             )
-            ->withPaths('vendor/se7enxweb/content-forms/features/ContentEdit'))
+            ->withPaths('vendor/ibexa/content-forms/features/ContentEdit'))
         ->withSuite((new Suite('fieldtype_form'))
             ->withContexts(
                 ContentTypeContext::class,
                 FieldTypeFormContext::class,
                 SelectionFieldTypeFormContext::class
             )
-            ->withPaths('vendor/se7enxweb/content-forms/features/FieldTypeForm'))
+            ->withPaths('vendor/ibexa/content-forms/features/FieldTypeForm'))
         ->withSuite((new Suite('user_registration'))
             ->withContexts(
                 UserRegistrationContext::class,
                 MinkContext::class,
                 YamlConfigurationContext::class
             )
-            ->withPaths('vendor/se7enxweb/content-forms/features/User/Registration')));
+            ->withPaths('vendor/ibexa/content-forms/features/User/Registration')));
