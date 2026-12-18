@@ -5,7 +5,7 @@
     "type": "ibexa-bundle",
     "replace": {
         "ezsystems/ezplatform-content-forms": "*",
-        "ibexa/content-forms": "*"
+        "ibexa/content-forms": "^6.0"
     },
     "require": {
         "php": ">=8.4",
