@@ -61,6 +61,12 @@ parameters:
 			path: src/bundle/DependencyInjection/Configuration/Parser/UserEdit.php
 
 		-
+			message: '#^Method Ibexa\\Bundle\\ContentForms\\DependencyInjection\\IbexaContentFormsExtension\:\:load\(\) has parameter \$configs with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/bundle/DependencyInjection/IbexaContentFormsExtension.php
+
+		-
 			message: '#^Call to an undefined method Symfony\\Component\\DependencyInjection\\Extension\\ExtensionInterface\:\:addConfigParser\(\)\.$#'
 			identifier: method.notFound
 			count: 4
@@ -619,12 +625,6 @@ parameters:
 			path: src/lib/Behat/Context/UserRegistrationContext.php
 
 		-
-			message: '#^Method Ibexa\\ContentForms\\Behat\\Context\\UserRegistrationContext\:\:loginAs\(\) has no return type specified\.$#'
-			identifier: missingType.return
-			count: 1
-			path: src/lib/Behat/Context/UserRegistrationContext.php
-
-		-
 			message: '#^Method Ibexa\\ContentForms\\Behat\\Context\\UserRegistrationContext\:\:loginAsUserWithUserRegisterPolicy\(\) has no return type specified\.$#'
 			identifier: missingType.return
 			count: 1
@@ -632,6 +632,12 @@ parameters:
 
 		-
 			message: '#^Method Ibexa\\ContentForms\\Behat\\Context\\UserRegistrationContext\:\:loginAsUserWithoutRegisterPolicy\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/lib/Behat/Context/UserRegistrationContext.php
+
+		-
+			message: '#^Method Ibexa\\ContentForms\\Behat\\Context\\UserRegistrationContext\:\:loginAs\(\) has no return type specified\.$#'
 			identifier: missingType.return
 			count: 1
 			path: src/lib/Behat/Context/UserRegistrationContext.php
@@ -881,6 +887,12 @@ parameters:
 			identifier: arguments.count
 			count: 1
 			path: src/lib/Content/View/Filter/ContentCreateViewFilter.php
+
+		-
+			message: '#^Call to an undefined method object\:\:isAutosaveEnabled\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/lib/Content/View/Filter/ContentEditViewFilter.php
 
 		-
 			message: '#^Method Ibexa\\ContentForms\\Content\\View\\Filter\\ContentEditViewFilter\:\:handleContentEditForm\(\) has no return type specified\.$#'
@@ -1231,18 +1243,6 @@ parameters:
 			path: src/lib/FieldType/DataTransformer/AbstractBinaryBaseTransformer.php
 
 		-
-			message: '#^Class Ibexa\\ContentForms\\FieldType\\DataTransformer\\AuthorValueTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/lib/FieldType/DataTransformer/AuthorValueTransformer.php
-
-		-
-			message: '#^Class Ibexa\\ContentForms\\FieldType\\DataTransformer\\BinaryFileValueTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/lib/FieldType/DataTransformer/BinaryFileValueTransformer.php
-
-		-
 			message: '#^Method Ibexa\\ContentForms\\FieldType\\DataTransformer\\BinaryFileValueTransformer\:\:reverseTransform\(\) has parameter \$value with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
@@ -1255,22 +1255,10 @@ parameters:
 			path: src/lib/FieldType/DataTransformer/BinaryFileValueTransformer.php
 
 		-
-			message: '#^Class Ibexa\\ContentForms\\FieldType\\DataTransformer\\DateTimeValueTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/lib/FieldType/DataTransformer/DateTimeValueTransformer.php
-
-		-
 			message: '#^Parameter \#1 \$timestamp of static method Ibexa\\Core\\FieldType\\DateAndTime\\Value\:\:fromTimestamp\(\) expects int, float\|int\<min, \-1\>\|int\<1, max\>\|string given\.$#'
 			identifier: argument.type
 			count: 1
 			path: src/lib/FieldType/DataTransformer/DateTimeValueTransformer.php
-
-		-
-			message: '#^Class Ibexa\\ContentForms\\FieldType\\DataTransformer\\DateValueTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/lib/FieldType/DataTransformer/DateValueTransformer.php
 
 		-
 			message: '#^Parameter \#1 \$timestamp of static method Ibexa\\Core\\FieldType\\Date\\Value\:\:fromTimestamp\(\) expects int, float\|int\<min, \-1\>\|int\<1, max\>\|string given\.$#'
@@ -1279,22 +1267,10 @@ parameters:
 			path: src/lib/FieldType/DataTransformer/DateValueTransformer.php
 
 		-
-			message: '#^Class Ibexa\\ContentForms\\FieldType\\DataTransformer\\FieldValueTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/lib/FieldType/DataTransformer/FieldValueTransformer.php
-
-		-
 			message: '#^Method Ibexa\\ContentForms\\FieldType\\DataTransformer\\FieldValueTransformer\:\:transform\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
 			path: src/lib/FieldType/DataTransformer/FieldValueTransformer.php
-
-		-
-			message: '#^Class Ibexa\\ContentForms\\FieldType\\DataTransformer\\ImageAssetValueTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/lib/FieldType/DataTransformer/ImageAssetValueTransformer.php
 
 		-
 			message: '#^Method Ibexa\\ContentForms\\FieldType\\DataTransformer\\ImageAssetValueTransformer\:\:reverseTransform\(\) has parameter \$value with no value type specified in iterable type array\.$#'
@@ -1309,12 +1285,6 @@ parameters:
 			path: src/lib/FieldType/DataTransformer/ImageAssetValueTransformer.php
 
 		-
-			message: '#^Class Ibexa\\ContentForms\\FieldType\\DataTransformer\\ImageValueTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/lib/FieldType/DataTransformer/ImageValueTransformer.php
-
-		-
 			message: '#^Method Ibexa\\ContentForms\\FieldType\\DataTransformer\\ImageValueTransformer\:\:reverseTransform\(\) has parameter \$value with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
@@ -1325,18 +1295,6 @@ parameters:
 			identifier: missingType.iterableValue
 			count: 1
 			path: src/lib/FieldType/DataTransformer/ImageValueTransformer.php
-
-		-
-			message: '#^Class Ibexa\\ContentForms\\FieldType\\DataTransformer\\KeywordValueTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/lib/FieldType/DataTransformer/KeywordValueTransformer.php
-
-		-
-			message: '#^Class Ibexa\\ContentForms\\FieldType\\DataTransformer\\MediaValueTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/lib/FieldType/DataTransformer/MediaValueTransformer.php
 
 		-
 			message: '#^Method Ibexa\\ContentForms\\FieldType\\DataTransformer\\MediaValueTransformer\:\:reverseTransform\(\) has parameter \$value with no value type specified in iterable type array\.$#'
@@ -1351,18 +1309,6 @@ parameters:
 			path: src/lib/FieldType/DataTransformer/MediaValueTransformer.php
 
 		-
-			message: '#^Class Ibexa\\ContentForms\\FieldType\\DataTransformer\\MultiSelectionValueTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/lib/FieldType/DataTransformer/MultiSelectionValueTransformer.php
-
-		-
-			message: '#^Class Ibexa\\ContentForms\\FieldType\\DataTransformer\\MultipleCountryValueTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/lib/FieldType/DataTransformer/MultipleCountryValueTransformer.php
-
-		-
 			message: '#^Method Ibexa\\ContentForms\\FieldType\\DataTransformer\\MultipleCountryValueTransformer\:\:__construct\(\) has parameter \$countriesInfo with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
@@ -1375,24 +1321,6 @@ parameters:
 			path: src/lib/FieldType/DataTransformer/MultipleCountryValueTransformer.php
 
 		-
-			message: '#^Class Ibexa\\ContentForms\\FieldType\\DataTransformer\\RelationListValueTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/lib/FieldType/DataTransformer/RelationListValueTransformer.php
-
-		-
-			message: '#^Class Ibexa\\ContentForms\\FieldType\\DataTransformer\\RelationValueTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/lib/FieldType/DataTransformer/RelationValueTransformer.php
-
-		-
-			message: '#^Class Ibexa\\ContentForms\\FieldType\\DataTransformer\\SingleCountryValueTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/lib/FieldType/DataTransformer/SingleCountryValueTransformer.php
-
-		-
 			message: '#^Method Ibexa\\ContentForms\\FieldType\\DataTransformer\\SingleCountryValueTransformer\:\:__construct\(\) has parameter \$countriesInfo with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
@@ -1403,18 +1331,6 @@ parameters:
 			identifier: missingType.iterableValue
 			count: 1
 			path: src/lib/FieldType/DataTransformer/SingleCountryValueTransformer.php
-
-		-
-			message: '#^Class Ibexa\\ContentForms\\FieldType\\DataTransformer\\SingleSelectionValueTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/lib/FieldType/DataTransformer/SingleSelectionValueTransformer.php
-
-		-
-			message: '#^Class Ibexa\\ContentForms\\FieldType\\DataTransformer\\TimeValueTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/lib/FieldType/DataTransformer/TimeValueTransformer.php
 
 		-
 			message: '#^Method Ibexa\\ContentForms\\FieldType\\FieldTypeFormMapperDispatcher\:\:map\(\) has parameter \$fieldForm with generic interface Symfony\\Component\\Form\\FormInterface but does not specify its types\: TData$#'
@@ -1975,13 +1891,13 @@ parameters:
 			path: src/lib/Form/Processor/ContentFormProcessor.php
 
 		-
-			message: '#^Method Ibexa\\ContentForms\\Form\\Processor\\ContentFormProcessor\:\:processPublish\(\) has no return type specified\.$#'
+			message: '#^Method Ibexa\\ContentForms\\Form\\Processor\\ContentFormProcessor\:\:processPublishAndEdit\(\) has no return type specified\.$#'
 			identifier: missingType.return
 			count: 1
 			path: src/lib/Form/Processor/ContentFormProcessor.php
 
 		-
-			message: '#^Method Ibexa\\ContentForms\\Form\\Processor\\ContentFormProcessor\:\:processPublishAndEdit\(\) has no return type specified\.$#'
+			message: '#^Method Ibexa\\ContentForms\\Form\\Processor\\ContentFormProcessor\:\:processPublish\(\) has no return type specified\.$#'
 			identifier: missingType.return
 			count: 1
 			path: src/lib/Form/Processor/ContentFormProcessor.php
@@ -2093,18 +2009,6 @@ parameters:
 			identifier: missingType.return
 			count: 1
 			path: src/lib/Form/Processor/User/UserUpdateFormProcessor.php
-
-		-
-			message: '#^Class Ibexa\\ContentForms\\Form\\Transformer\\JsonToArrayTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/lib/Form/Transformer/JsonToArrayTransformer.php
-
-		-
-			message: '#^Class Ibexa\\ContentForms\\Form\\Transformer\\RelationTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/lib/Form/Transformer/RelationTransformer.php
 
 		-
 			message: '#^Method Ibexa\\ContentForms\\Form\\Transformer\\RelationTransformer\:\:transform\(\) return type has no value type specified in iterable type array\.$#'
@@ -2219,6 +2123,12 @@ parameters:
 			identifier: missingType.return
 			count: 1
 			path: src/lib/Form/Type/Content/ContentFieldType.php
+
+		-
+			message: '#^Call to an undefined method object\:\:getOptions\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/lib/Form/Type/Content/FieldCollectionType.php
 
 		-
 			message: '#^Method Ibexa\\ContentForms\\Form\\Type\\Content\\FieldCollectionType\:\:buildForm\(\) has no return type specified\.$#'
@@ -2361,12 +2271,6 @@ parameters:
 		-
 			message: '#^Method Ibexa\\ContentForms\\Form\\Type\\FieldType\\AuthorFieldType\:\:filterOutEmptyAuthors\(\) has no return type specified\.$#'
 			identifier: missingType.return
-			count: 1
-			path: src/lib/Form/Type/FieldType/AuthorFieldType.php
-
-		-
-			message: '#^Method Ibexa\\ContentForms\\Form\\Type\\FieldType\\AuthorFieldType\:\:getViewTransformer\(\) return type with generic interface Symfony\\Component\\Form\\DataTransformerInterface does not specify its types\: T, R$#'
-			identifier: missingType.generics
 			count: 1
 			path: src/lib/Form/Type/FieldType/AuthorFieldType.php
 
@@ -3217,13 +3121,19 @@ parameters:
 			path: tests/lib/Event/FormActionEventTest.php
 
 		-
+			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\FieldValueTransformerTest\:\:testReverseTransformNull\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: tests/lib/FieldType/DataTransformer/FieldValueTransformerTest.php
+
+		-
 			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\FieldValueTransformerTest\:\:testReverseTransform\(\) has no return type specified\.$#'
 			identifier: missingType.return
 			count: 1
 			path: tests/lib/FieldType/DataTransformer/FieldValueTransformerTest.php
 
 		-
-			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\FieldValueTransformerTest\:\:testReverseTransformNull\(\) has no return type specified\.$#'
+			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\FieldValueTransformerTest\:\:testTransformNull\(\) has no return type specified\.$#'
 			identifier: missingType.return
 			count: 1
 			path: tests/lib/FieldType/DataTransformer/FieldValueTransformerTest.php
@@ -3235,10 +3145,10 @@ parameters:
 			path: tests/lib/FieldType/DataTransformer/FieldValueTransformerTest.php
 
 		-
-			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\FieldValueTransformerTest\:\:testTransformNull\(\) has no return type specified\.$#'
+			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\MultiSelectionValueTransformerTest\:\:testReverseTransformNull\(\) has no return type specified\.$#'
 			identifier: missingType.return
 			count: 1
-			path: tests/lib/FieldType/DataTransformer/FieldValueTransformerTest.php
+			path: tests/lib/FieldType/DataTransformer/MultiSelectionValueTransformerTest.php
 
 		-
 			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\MultiSelectionValueTransformerTest\:\:testReverseTransform\(\) has no return type specified\.$#'
@@ -3253,8 +3163,14 @@ parameters:
 			path: tests/lib/FieldType/DataTransformer/MultiSelectionValueTransformerTest.php
 
 		-
-			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\MultiSelectionValueTransformerTest\:\:testReverseTransformNull\(\) has no return type specified\.$#'
+			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\MultiSelectionValueTransformerTest\:\:testTransformNull\(\) has no return type specified\.$#'
 			identifier: missingType.return
+			count: 1
+			path: tests/lib/FieldType/DataTransformer/MultiSelectionValueTransformerTest.php
+
+		-
+			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\MultiSelectionValueTransformerTest\:\:testTransformNull\(\) has parameter \$value with no type specified\.$#'
+			identifier: missingType.parameter
 			count: 1
 			path: tests/lib/FieldType/DataTransformer/MultiSelectionValueTransformerTest.php
 
@@ -3266,18 +3182,6 @@ parameters:
 
 		-
 			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\MultiSelectionValueTransformerTest\:\:testTransform\(\) has parameter \$valueAsArray with no type specified\.$#'
-			identifier: missingType.parameter
-			count: 1
-			path: tests/lib/FieldType/DataTransformer/MultiSelectionValueTransformerTest.php
-
-		-
-			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\MultiSelectionValueTransformerTest\:\:testTransformNull\(\) has no return type specified\.$#'
-			identifier: missingType.return
-			count: 1
-			path: tests/lib/FieldType/DataTransformer/MultiSelectionValueTransformerTest.php
-
-		-
-			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\MultiSelectionValueTransformerTest\:\:testTransformNull\(\) has parameter \$value with no type specified\.$#'
 			identifier: missingType.parameter
 			count: 1
 			path: tests/lib/FieldType/DataTransformer/MultiSelectionValueTransformerTest.php
@@ -3301,18 +3205,6 @@ parameters:
 			path: tests/lib/FieldType/DataTransformer/MultipleCountryValueTransformerTest.php
 
 		-
-			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\MultipleCountryValueTransformerTest\:\:testReverseTransform\(\) has no return type specified\.$#'
-			identifier: missingType.return
-			count: 1
-			path: tests/lib/FieldType/DataTransformer/MultipleCountryValueTransformerTest.php
-
-		-
-			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\MultipleCountryValueTransformerTest\:\:testReverseTransform\(\) has parameter \$valueAsArray with no type specified\.$#'
-			identifier: missingType.parameter
-			count: 1
-			path: tests/lib/FieldType/DataTransformer/MultipleCountryValueTransformerTest.php
-
-		-
 			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\MultipleCountryValueTransformerTest\:\:testReverseTransformNull\(\) has no return type specified\.$#'
 			identifier: missingType.return
 			count: 1
@@ -3325,13 +3217,13 @@ parameters:
 			path: tests/lib/FieldType/DataTransformer/MultipleCountryValueTransformerTest.php
 
 		-
-			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\MultipleCountryValueTransformerTest\:\:testTransform\(\) has no return type specified\.$#'
+			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\MultipleCountryValueTransformerTest\:\:testReverseTransform\(\) has no return type specified\.$#'
 			identifier: missingType.return
 			count: 1
 			path: tests/lib/FieldType/DataTransformer/MultipleCountryValueTransformerTest.php
 
 		-
-			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\MultipleCountryValueTransformerTest\:\:testTransform\(\) has parameter \$valueAsArray with no type specified\.$#'
+			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\MultipleCountryValueTransformerTest\:\:testReverseTransform\(\) has parameter \$valueAsArray with no type specified\.$#'
 			identifier: missingType.parameter
 			count: 1
 			path: tests/lib/FieldType/DataTransformer/MultipleCountryValueTransformerTest.php
@@ -3344,6 +3236,18 @@ parameters:
 
 		-
 			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\MultipleCountryValueTransformerTest\:\:testTransformNull\(\) has parameter \$value with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: tests/lib/FieldType/DataTransformer/MultipleCountryValueTransformerTest.php
+
+		-
+			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\MultipleCountryValueTransformerTest\:\:testTransform\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: tests/lib/FieldType/DataTransformer/MultipleCountryValueTransformerTest.php
+
+		-
+			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\MultipleCountryValueTransformerTest\:\:testTransform\(\) has parameter \$valueAsArray with no type specified\.$#'
 			identifier: missingType.parameter
 			count: 1
 			path: tests/lib/FieldType/DataTransformer/MultipleCountryValueTransformerTest.php
@@ -3379,6 +3283,12 @@ parameters:
 			path: tests/lib/FieldType/DataTransformer/RelationListValueTransformerTest.php
 
 		-
+			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\SingleSelectionValueTransformerTest\:\:testReverseTransformNull\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: tests/lib/FieldType/DataTransformer/SingleSelectionValueTransformerTest.php
+
+		-
 			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\SingleSelectionValueTransformerTest\:\:testReverseTransform\(\) has no return type specified\.$#'
 			identifier: missingType.return
 			count: 1
@@ -3386,24 +3296,6 @@ parameters:
 
 		-
 			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\SingleSelectionValueTransformerTest\:\:testReverseTransform\(\) has parameter \$value with no type specified\.$#'
-			identifier: missingType.parameter
-			count: 1
-			path: tests/lib/FieldType/DataTransformer/SingleSelectionValueTransformerTest.php
-
-		-
-			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\SingleSelectionValueTransformerTest\:\:testReverseTransformNull\(\) has no return type specified\.$#'
-			identifier: missingType.return
-			count: 1
-			path: tests/lib/FieldType/DataTransformer/SingleSelectionValueTransformerTest.php
-
-		-
-			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\SingleSelectionValueTransformerTest\:\:testTransform\(\) has no return type specified\.$#'
-			identifier: missingType.return
-			count: 1
-			path: tests/lib/FieldType/DataTransformer/SingleSelectionValueTransformerTest.php
-
-		-
-			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\SingleSelectionValueTransformerTest\:\:testTransform\(\) has parameter \$value with no type specified\.$#'
 			identifier: missingType.parameter
 			count: 1
 			path: tests/lib/FieldType/DataTransformer/SingleSelectionValueTransformerTest.php
@@ -3421,6 +3313,18 @@ parameters:
 			path: tests/lib/FieldType/DataTransformer/SingleSelectionValueTransformerTest.php
 
 		-
+			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\SingleSelectionValueTransformerTest\:\:testTransform\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: tests/lib/FieldType/DataTransformer/SingleSelectionValueTransformerTest.php
+
+		-
+			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\SingleSelectionValueTransformerTest\:\:testTransform\(\) has parameter \$value with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: tests/lib/FieldType/DataTransformer/SingleSelectionValueTransformerTest.php
+
+		-
 			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\SingleSelectionValueTransformerTest\:\:transformNullProvider\(\) has no return type specified\.$#'
 			identifier: missingType.return
 			count: 1
@@ -3431,12 +3335,6 @@ parameters:
 			identifier: missingType.return
 			count: 1
 			path: tests/lib/FieldType/DataTransformer/SingleSelectionValueTransformerTest.php
-
-		-
-			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\TimeValueTransformerTest\:\:testTransform\(\) has no return type specified\.$#'
-			identifier: missingType.return
-			count: 1
-			path: tests/lib/FieldType/DataTransformer/TimeValueTransformerTest.php
 
 		-
 			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\TimeValueTransformerTest\:\:testTransformInvalidValue\(\) has no return type specified\.$#'
@@ -3452,6 +3350,12 @@ parameters:
 
 		-
 			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\TimeValueTransformerTest\:\:testTransformZero\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: tests/lib/FieldType/DataTransformer/TimeValueTransformerTest.php
+
+		-
+			message: '#^Method Ibexa\\Tests\\ContentForms\\FieldType\\DataTransformer\\TimeValueTransformerTest\:\:testTransform\(\) has no return type specified\.$#'
 			identifier: missingType.return
 			count: 1
 			path: tests/lib/FieldType/DataTransformer/TimeValueTransformerTest.php
@@ -3629,3 +3533,4 @@ parameters:
 			identifier: missingType.parameter
 			count: 1
 			path: tests/lib/Validator/Constraints/UserAccountPasswordValidatorTest.php
+
