@@ -1,7 +1,7 @@
 {
     "name": "ibexa/content-forms",
     "description": "Use Symfony Forms with Ibexa Content & User objects",
-    "license": "GPL-2.0-only",
+    "license": "(GPL-2.0-only or proprietary)",
     "type": "ibexa-bundle",
     "replace": {
         "ezsystems/ezplatform-content-forms": "*"
@@ -10,24 +10,24 @@
         "php": " >=8.3",
         "ext-json": "*",
         "ibexa/core": "~5.0.x-dev",
-        "jms/translation-bundle": "^2.4",
-        "symfony/config": "^7.3",
-        "symfony/dependency-injection": "^7.3",
-        "symfony/event-dispatcher": "^7.3",
-        "symfony/filesystem": "^7.3",
-        "symfony/form": "^7.3",
-        "symfony/http-foundation": "^7.3",
-        "symfony/http-kernel": "^7.3",
-        "symfony/options-resolver": "^7.3",
-        "symfony/routing": "^7.3",
-        "symfony/translation": "^7.3",
-        "symfony/validator": "^7.3",
-        "symfony/yaml": "^7.3"
+        "symfony/config": "^7.4",
+        "symfony/dependency-injection": "^7.4",
+        "symfony/event-dispatcher": "^7.4",
+        "symfony/filesystem": "^7.4",
+        "symfony/form": "^7.4",
+        "symfony/http-foundation": "^7.4",
+        "symfony/http-kernel": "^7.4",
+        "symfony/options-resolver": "^7.4",
+        "symfony/routing": "^7.4",
+        "symfony/translation": "^7.4",
+        "symfony/validator": "^7.4",
+        "symfony/yaml": "^7.4"
     },
     "require-dev": {
         "behat/behat": "^3.5",
         "ibexa/behat": "~5.0.x-dev",
-        "ibexa/code-style": "~2.0.0",
+        "ibexa/code-style": "~2.3.1",
+        "ibexa/doctrine-migrations": "~5.0.x-dev",
         "ibexa/doctrine-schema": "~5.0.x-dev",
         "ibexa/http-cache": "~5.0.x-dev",
         "ibexa/notifications": "~5.0.x-dev",
@@ -35,10 +35,11 @@
         "ibexa/rest": "~5.0.x-dev",
         "ibexa/test-core": "~5.0.x-dev",
         "matthiasnoback/symfony-dependency-injection-test": "^5.0",
-        "phpunit/phpunit": "^9.6",
         "phpstan/phpstan": "^2.1",
         "phpstan/phpstan-phpunit": "^2.0",
-        "phpstan/phpstan-symfony": "^2.0"
+        "phpstan/phpstan-symfony": "^2.0",
+        "phpunit/phpunit": "^9.6",
+        "webmozart/assert": "^2.3"
     },
     "autoload": {
         "psr-4": {
