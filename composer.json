@@ -62,5 +62,7 @@
         "phpstan": "phpstan analyse",
         "test": "phpunit -c phpunit.xml.dist",
         "test-integration": "phpunit -c phpunit.integration.xml.dist"
-    }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
 }
