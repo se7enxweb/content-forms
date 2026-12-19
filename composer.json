@@ -11,7 +11,7 @@
         "php": ">=8.3 <8.8",
         "ext-json": "*",
         "se7enxweb/exponential-platform-dxp-core": "^5.1.4",
-        "se7enxweb/synergy": "~7.4.28"
+        "se7enxweb/synergy": "~7.4.29"
     },
     "require-dev": {
         "behat/behat": "^3.5",
