@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/content-forms",
     "description": "Use Symfony Forms with Ibexa Content & User objects",
-    "license": "(GPL-2.0-only or proprietary)",
+    "license": "GPL-2.0-or-later",
     "type": "ibexa-bundle",
     "replace": {
         "ezsystems/ezplatform-content-forms": "*",
@@ -33,7 +33,6 @@
         "ibexa/doctrine-schema": "~6.0.x-dev",
         "ibexa/http-cache": "~6.0.x-dev",
         "ibexa/notifications": "~6.0.x-dev",
-        "ibexa/phpstan": "~6.0.x-dev",
         "ibexa/rector": "~6.0.x-dev",
         "ibexa/rest": "~6.0.x-dev",
         "ibexa/test-core": "~6.0.x-dev",
