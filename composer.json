@@ -29,7 +29,6 @@
         "friends-of-behat/mink-extension": "^3.0@alpha",
         "ibexa/behat": "~6.0.x-dev",
         "ibexa/code-style": "~2.3.1",
-        "ibexa/doctrine-migrations": "~6.0.x-dev",
         "ibexa/doctrine-schema": "~6.0.x-dev",
         "ibexa/http-cache": "~6.0.x-dev",
         "ibexa/notifications": "~6.0.x-dev",
@@ -41,6 +40,7 @@
         "phpstan/phpstan-phpunit": "^2.0",
         "phpstan/phpstan-symfony": "^2.0",
         "phpunit/phpunit": "^11.5",
+        "se7enxweb/doctrine-migrations": "^6.0.0.2",
         "symfony/runtime": "^8.1",
         "webmozart/assert": "^2.3"
     },
